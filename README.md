@@ -4,6 +4,18 @@
 
 Le **Cabinet ABELLO, géomètre-expert**, développe un assistant pour **verser plus vite les limites au RFU** de Géofoncier, à partir de QGIS et de l'extension officielle « Géofoncier Éditeur RFU ».
 
+## Aperçu
+
+![Revue des sommets, plan en fond](images/demo_revue.gif)
+
+*Captures réelles de l'extension dans QGIS. Les données affichées sont fictives.*
+
+| | |
+|---|---|
+| **1. Le plan se cale en fond, la limite nouvelle est tracée en bleu.** Sommet rouge : nature à choisir. Sommet orange : nature proposée, à confirmer. | ![Vue d'ensemble](images/demo_1_vue_ensemble.png) |
+| **2. Zoom sur chaque sommet.** Ici, un type inconnu de Géofoncier est signalé : sans cette alerte, il aurait été importé comme « Borne ». | ![Sommet à choisir](images/demo_2_sommet_a_choisir.png) |
+| **3. Tout est confirmé, en vert.** Le fichier peut être transmis à l'extension Géofoncier ; l'envoi reste au géomètre-expert. | ![Tout confirmé](images/demo_3_tout_confirme.png) |
+
 ## L'idée : deux briques distinctes
 
 **1. L'extension QGIS** – elle complète l'extension officielle Géofoncier.
