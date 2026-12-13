@@ -22,10 +22,11 @@ Le skill prépare et contrôle, il n'envoie rien. L'extension fonctionne aussi s
 ## Où en est-on
 
 - [x] Premier versement réel réalisé avec l'outil
+- [x] Calage automatique du plan PDF sous les limites : premier essai réussi
+- [x] Première version de l'extension : plan en fond, revue des sommets un par un
 - [ ] Validation sur une série de dossiers
 - [ ] Skill : contrôle du procès-verbal (signatures, noms par rapport aux titres)
 - [ ] Skill : préparation du fichier d'import à partir du plan et du listing de points
-- [ ] Extension : revue des sommets un par un, plan en fond
 - [ ] Ouverture du code
 
 ## Suivre le projet
