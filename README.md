@@ -12,7 +12,7 @@ Le **Cabinet ABELLO, géomètre-expert**, développe un assistant pour **verser 
 
 | | |
 |---|---|
-| **1. Le plan se cale en fond, la limite nouvelle est tracée en bleu.** Sommet rouge : nature à choisir. Sommet orange : nature proposée, à confirmer. | ![Vue d'ensemble](images/demo_1_vue_ensemble.png) |
+| **1. Le plan se cale tout seul en fond, sans IA ; la limite nouvelle est tracée en bleu.** Sommet rouge : nature à choisir. Sommet orange : nature proposée, à confirmer. | ![Vue d'ensemble](images/demo_1_vue_ensemble.png) |
 | **2. Zoom sur chaque sommet.** Ici, un type inconnu de Géofoncier est signalé : sans cette alerte, il aurait été importé comme « Borne ». | ![Sommet à choisir](images/demo_2_sommet_a_choisir.png) |
 | **3. Tout est confirmé, en vert.** Le fichier peut être transmis à l'extension Géofoncier ; l'envoi reste au géomètre-expert. | ![Tout confirmé](images/demo_3_tout_confirme.png) |
 
@@ -21,7 +21,8 @@ Le **Cabinet ABELLO, géomètre-expert**, développe un assistant pour **verser 
 **1. L'extension QGIS** – elle complète l'extension officielle Géofoncier.
 - Plus de mot de passe à retaper : une connexion par jour, en un double-clic.
 - QGIS s'ouvre, télécharge la zone, règle la projection et importe les sommets tout seul.
-- Le plan s'affiche en fond, la limite nouvelle par-dessus ; on clique sur chaque sommet pour confirmer sa nature (borne, axe de mur, clou…).
+- Le plan PDF du dossier se cale tout seul en fond, **sans IA** : l'extension retrouve dans le plan les numéros des sommets, l'échelle et le trait de la limite.
+- La limite nouvelle est tracée par-dessus ; on clique sur chaque sommet pour confirmer sa nature (borne, axe de mur, clou…).
 - Le géomètre-expert vérifie et **reste seul à valider l'envoi**.
 
 **2. Le skill** – un assistant IA (skill pour Claude), à côté de l'extension.
@@ -34,7 +35,7 @@ Le skill prépare et contrôle, il n'envoie rien. L'extension fonctionne aussi s
 ## Où en est-on
 
 - [x] Premier versement réel réalisé avec l'outil
-- [x] Calage automatique du plan PDF sous les limites : premier essai réussi
+- [x] Calage automatique du plan PDF par l'extension, sans IA : premier essai réussi
 - [x] Première version de l'extension : plan en fond, revue des sommets un par un
 - [ ] Validation sur une série de dossiers
 - [ ] Skill : contrôle du procès-verbal (signatures, noms par rapport aux titres)
