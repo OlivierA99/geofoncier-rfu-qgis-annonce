@@ -12,18 +12,19 @@ Le **Cabinet ABELLO, géomètre-expert**, développe un assistant pour **verser 
 - Le plan s'affiche en fond, la limite nouvelle par-dessus ; on clique sur chaque sommet pour confirmer sa nature (borne, axe de mur, clou…).
 - Le géomètre-expert vérifie et **reste seul à valider l'envoi**.
 
-**2. L'assistant IA** – un outil à part, à côté de l'extension.
-- Avant tout versement, il lit le procès-verbal de bornage et contrôle que chaque limite est signée par toutes les parties. Limite non signée ou carence : pas de versement.
-- Il lit le plan et propose la nature de chaque sommet.
+**2. Le skill** – un assistant IA (skill pour Claude), à côté de l'extension.
+- Il retrouve le procès-verbal de bornage et contrôle que chaque limite est signée par toutes les parties. Limite non signée ou carence : pas de versement.
+- Il vérifie que les noms des signataires correspondent aux propriétaires indiqués par les titres.
+- Il relève les coordonnées des sommets et prépare le fichier d'import pour l'extension.
 
-L'extension fonctionne sans l'assistant IA : celui-ci prépare et contrôle, il n'envoie rien.
+Le skill prépare et contrôle, il n'envoie rien. L'extension fonctionne aussi sans lui.
 
 ## Où en est-on
 
 - [x] Premier versement réel réalisé avec l'outil
 - [ ] Validation sur une série de dossiers
-- [ ] Assistant IA : contrôle des signatures du procès-verbal
-- [ ] Préparation automatique à partir du plan et du listing de points
+- [ ] Skill : contrôle du procès-verbal (signatures, noms par rapport aux titres)
+- [ ] Skill : préparation du fichier d'import à partir du plan et du listing de points
 - [ ] Extension : revue des sommets un par un, plan en fond
 - [ ] Ouverture du code
 
